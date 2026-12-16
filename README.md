@@ -1,2 +1,1 @@
-# cyanobacteria-genomics-workflows
-Bash, Snakemake and R workflows for processing Illumina and ONT reads and calling SNPs and structural variants in cyanobacteria
+A collection of workflows and scripts for cyanobacterial genomics, including read processing and SNP/SV analysis for Synechococcus PCC 7942 and Anabaena.
